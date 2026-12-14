@@ -1,37 +1,36 @@
-# Mahender Khurana — Premium Editorial Website
+# Mahender Khurana – Premium Website (React)
 
-A responsive multi-page React website for Mahender Khurana, built with React 18, Vite, React Router and Framer Motion.
+React + Vite + Framer Motion + Lenis (smooth scroll).
 
-## Design direction
-
-- Luxury editorial visual language: deep charcoal, antique gold, warm ivory and restrained maroon.
-- Playfair Display + Manrope typography.
-- Cinematic founder hero, editorial image treatments, timeline, venture cards, leadership grid and media cards.
-- Responsive navigation with a mobile bottom dock and touch-friendly layouts.
-- Motion/reveal effects respect `prefers-reduced-motion`.
-
-## Pages
-
-Home, About, Journey, Sunder Group, Leadership, Media, Music, Awards and Contact.
-
-## Run locally
+## Run
 
 ```bash
-npm install
-npm run dev
+npm install        # one time
+npm run dev        # development  -> http://localhost:5173
+npm run build      # production build -> /dist
+npm run preview    # test the production build
 ```
+Node 18+ required.
 
-## Production build
+## Deploy
+Upload the `dist` folder (after `npm run build`).
+Single-page routing: every URL must fall back to `index.html`
+(`vercel.json` is included for Vercel; on Netlify/Apache/Nginx add the same rewrite).
 
-```bash
-npm run build
-npm run preview
+## Edit content
+Everything (text, links, images, team, timeline, media cards) is in **`src/data/content.js`**.
+- `site.email` – add the official email; the contact form then opens an email to it.
+- `awards` – add verified awards; the Awards page lists them automatically.
+- Images live in `public/assets/`.
+
+## Structure
 ```
-
-## Deploy to Vercel
-
-Import this folder/repository into Vercel. Framework preset: Vite. Build command: `npm run build`. Output directory: `dist`. The included `vercel.json` supports SPA route fallback.
-
-## Content and integrations
-
-The existing content and provided imagery have been retained where available. No unverified award claims, email address, phone number or new business facts have been invented. The contact form uses a `mailto:` handoff until an official recipient email or backend endpoint is supplied. External social and business links are maintained from the supplied project data.
+src/
+  App.jsx            routes, smooth scroll, preloader, page curtain
+  components/        Header, MenuOverlay, Footer, Preloader, Cursor, Page
+    ui/              Logo, Button, SplitText, WordScroll, Reveal, Parallax, Marquee…
+    sections/        HeroHome, StackCards, VenturesScroll, Collections, Blocks…
+  pages/             Home, About, Journey, SunderGroup, Leadership, Media, Music, Awards, Contact
+  styles/            base.css, layout.css, sections.css, pages.css, responsive.css
+```
+Colours/fonts: CSS variables at the top of `src/styles/base.css`.
