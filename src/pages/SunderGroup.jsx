@@ -2,7 +2,7 @@ import PageHero from '../components/sections/PageHero';
 import Collections from '../components/sections/Collections';
 import { CtaBand, Values, Vision } from '../components/sections/Blocks';
 import { Eyebrow, SectionHead, SplitText } from '../components/ui/Text';
-import { Parallax, Reveal } from '../components/ui/Motion.jsx';
+import { Parallax, Reveal } from '../components/ui/Effects';
 import { Btn } from '../components/ui/Button';
 import { img, site, ventures } from '../data/content';
 import { useDocTitle } from '../hooks/useDocTitle';

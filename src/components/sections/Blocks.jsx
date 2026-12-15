@@ -1,9 +1,9 @@
 import { useRef } from 'react';
-import { motion, useScroll, useTransform } from 'framer-motion';
+import { motion, useMotionValue, useScroll, useSpring, useTransform } from 'framer-motion';
 import { ArrowUpRight, Quote, Music2, Youtube } from 'lucide-react';
 import { Link } from 'react-router-dom';
 import { Eyebrow, SectionHead, SplitText } from '../ui/Text';
-import { Marquee, Parallax, Reveal } from '../ui/Motion.jsx';
+import { Marquee, Parallax, Reveal } from '../ui/Effects';
 import { Btn } from '../ui/Button';
 import { img, market, media, people, socials, values } from '../../data/content';
 
@@ -48,14 +48,52 @@ export function Values({ light = false }) {
 }
 
 /* ------------------------------------------------------------ Quote */
+/** Founder cut-out that "pops" out of the arch, with mouse-driven 3D tilt */
+function Pop3D() {
+  const rx = useMotionValue(0);
+  const ry = useMotionValue(0);
+  const srx = useSpring(rx, { stiffness: 90, damping: 16 });
+  const sry = useSpring(ry, { stiffness: 90, damping: 16 });
+  const move = (e) => {
+    const r = e.currentTarget.getBoundingClientRect();
+    ry.set(((e.clientX - r.left) / r.width - 0.5) * 22);
+    rx.set(-((e.clientY - r.top) / r.height - 0.5) * 16);
+  };
+  const leave = () => {
+    rx.set(0);
+    ry.set(0);
+  };
+  return (
+    <div className="q3d-stage" onMouseMove={move} onMouseLeave={leave}>
+      <div className="q3d-idle">
+        <motion.div className="q3d" style={{ rotateX: srx, rotateY: sry }}>
+          <span className="q3d-glow" />
+          <span className="q3d-ring" />
+          <div className="q3d-arch">
+            <i className="q3d-mk">MK</i>
+            <i className="q3d-beam" />
+          </div>
+          <div className="q3d-person">
+            <img src={img.cutout} alt="Mahender Khurana" loading="lazy" />
+          </div>
+          <span className="q3d-tag">
+            <small>Customer-first</small>
+            <b>Since 1975</b>
+          </span>
+          <span className="q3d-floor" />
+        </motion.div>
+      </div>
+    </div>
+  );
+}
+
 export function QuoteBand() {
   return (
     <section className="quote-band">
       <div className="quote-glow" aria-hidden="true" />
       <div className="container quote-grid">
         <Reveal className="quote-photo" x={-40} y={0}>
-          <Parallax src={img.portrait} alt="Mahender Khurana" amount={7} position="50% 18%" />
-          <span className="quote-photo-ring" />
+          <Pop3D />
         </Reveal>
         <div className="quote-copy">
           <Quote className="quote-mark" size={64} strokeWidth={1.2} />

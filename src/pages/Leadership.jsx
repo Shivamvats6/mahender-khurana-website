@@ -1,7 +1,7 @@
 import PageHero from '../components/sections/PageHero';
 import { CtaBand, PeopleGrid, QuoteBand } from '../components/sections/Blocks';
 import { Eyebrow, SectionHead, SplitText } from '../components/ui/Text';
-import { Parallax, Reveal } from '../components/ui/Motion.jsx';
+import { Parallax, Reveal } from '../components/ui/Effects';
 import { img } from '../data/content';
 import { useDocTitle } from '../hooks/useDocTitle';
 

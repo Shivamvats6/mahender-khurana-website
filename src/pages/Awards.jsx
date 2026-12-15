@@ -2,7 +2,7 @@ import { Award, HeartHandshake, ShieldCheck, Sparkles } from 'lucide-react';
 import PageHero from '../components/sections/PageHero';
 import { CtaBand } from '../components/sections/Blocks';
 import { Eyebrow, SectionHead, SplitText } from '../components/ui/Text';
-import { Reveal } from '../components/ui/Motion.jsx';
+import { Reveal } from '../components/ui/Effects';
 import { awards } from '../data/content';
 import { useDocTitle } from '../hooks/useDocTitle';
 

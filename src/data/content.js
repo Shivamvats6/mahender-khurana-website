@@ -15,6 +15,7 @@ export const site = {
 
 export const img = {
   portrait: '/assets/founder/mahender-portrait.webp',
+  cutout: '/assets/founder/mahender-cutout.webp',
   trio: '/assets/journey/trio.webp',
   family: '/assets/family/family-group.webp',
   embroidery: '/assets/business/embroidery-craft.webp',

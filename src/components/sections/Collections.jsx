@@ -2,7 +2,7 @@ import { useRef, useState } from 'react';
 import { AnimatePresence, motion, useMotionValue, useSpring } from 'framer-motion';
 import { ArrowUpRight } from 'lucide-react';
 import { SectionHead } from '../ui/Text';
-import { Reveal } from '../ui/Motion.jsx';
+import { Reveal } from '../ui/Effects';
 import { collections } from '../../data/content';
 import { ease } from '../ui/easing';
 

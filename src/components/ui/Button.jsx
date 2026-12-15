@@ -1,6 +1,6 @@
 import { Link } from 'react-router-dom';
 import { ArrowUpRight } from 'lucide-react';
-import { Magnetic } from './Motion.jsx';
+import { Magnetic } from './Effects';
 
 /**
  * Premium button – gold fill sweep, text roll and arrow slide on hover.

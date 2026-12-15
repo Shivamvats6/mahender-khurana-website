@@ -333,8 +333,9 @@
 .tn-col b {
   font-family: var(--display);
   font-weight: 500;
-  font-size: clamp(6rem, 18vw, 17rem);
-  line-height: 0.85;
+  font-size: clamp(7rem, 21vw, 20rem);
+  line-height: 1.02;
+  font-variant-numeric: lining-nums;
   color: transparent;
   -webkit-text-stroke: 1.5px var(--gold-2);
 }
@@ -345,7 +346,7 @@
   background-clip: text;
   -webkit-text-fill-color: transparent;
 }
-.tn-col span {
+.tn-col > span {
   margin-top: 14px;
   color: var(--muted);
   letter-spacing: 0.16em;

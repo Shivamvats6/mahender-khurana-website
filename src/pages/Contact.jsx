@@ -2,7 +2,7 @@ import { useState } from 'react';
 import { ArrowUpRight, Facebook, Globe, Instagram, Linkedin, MapPin, Send, Youtube } from 'lucide-react';
 import PageHero from '../components/sections/PageHero';
 import { Eyebrow, SplitText } from '../components/ui/Text';
-import { Reveal } from '../components/ui/Motion.jsx';
+import { Reveal } from '../components/ui/Effects';
 import { Btn } from '../components/ui/Button';
 import { site, socials } from '../data/content';
 import { useDocTitle } from '../hooks/useDocTitle';

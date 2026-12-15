@@ -3,7 +3,7 @@ import { motion, useScroll, useTransform } from 'framer-motion';
 import { ArrowUpRight } from 'lucide-react';
 import { Link } from 'react-router-dom';
 import { Eyebrow, SplitText } from '../ui/Text';
-import { Reveal } from '../ui/Motion.jsx';
+import { Reveal } from '../ui/Effects';
 import { useMedia } from '../../hooks/useMedia';
 import { ventures } from '../../data/content';
 

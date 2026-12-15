@@ -1,4 +1,4 @@
-import { Counter, Reveal } from '../ui/Motion.jsx';
+import { Counter, Reveal } from '../ui/Effects';
 import { stats } from '../../data/content';
 
 export default function Stats({ light = false }) {

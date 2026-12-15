@@ -2,7 +2,7 @@ import { ArrowUpRight, Facebook, Instagram, Linkedin, Youtube } from 'lucide-rea
 import PageHero from '../components/sections/PageHero';
 import { CtaBand, MediaCard } from '../components/sections/Blocks';
 import { Eyebrow, SectionHead, SplitText } from '../components/ui/Text';
-import { Reveal } from '../components/ui/Motion.jsx';
+import { Reveal } from '../components/ui/Effects';
 import { Btn } from '../components/ui/Button';
 import { img, media, socials } from '../data/content';
 import { useDocTitle } from '../hooks/useDocTitle';

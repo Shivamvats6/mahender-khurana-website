@@ -3,7 +3,7 @@ import { motion, useMotionValue, useScroll, useSpring, useTransform } from 'fram
 import { Play } from 'lucide-react';
 import { SplitText, Eyebrow } from '../ui/Text';
 import { Btn } from '../ui/Button';
-import { Marquee } from '../ui/Motion.jsx';
+import { Marquee } from '../ui/Effects';
 import { useApp } from '../../context';
 import { img, marquee, socials } from '../../data/content';
 import { ease } from '../ui/easing';

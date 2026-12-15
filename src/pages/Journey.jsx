@@ -3,7 +3,7 @@ import { motion, useScroll } from 'framer-motion';
 import PageHero from '../components/sections/PageHero';
 import { CtaBand } from '../components/sections/Blocks';
 import { Eyebrow, SectionHead, SplitText } from '../components/ui/Text';
-import { Counter, Parallax, Reveal } from '../components/ui/Motion.jsx';
+import { Counter, Parallax, Reveal } from '../components/ui/Effects';
 import { img, timeline } from '../data/content';
 import { useDocTitle } from '../hooks/useDocTitle';
 

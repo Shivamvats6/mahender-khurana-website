@@ -4,7 +4,7 @@ import { Link } from 'react-router-dom';
 import { ArrowUpRight } from 'lucide-react';
 import { ease } from './easing';
 import { useApp } from '../../context';
-import { Reveal } from './Motion.jsx';
+import { Reveal } from './Effects';
 
 /**
  * Masked word-by-word headline reveal.

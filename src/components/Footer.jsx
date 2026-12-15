@@ -4,7 +4,7 @@ import { useRef } from 'react';
 import { ArrowUp, ArrowUpRight, Facebook, Instagram, Linkedin, MapPin, Youtube } from 'lucide-react';
 import { Logo } from './ui/Logo';
 import { Btn } from './ui/Button';
-import { Magnetic, Marquee, Reveal } from './ui/Motion.jsx';
+import { Magnetic, Marquee, Reveal } from './ui/Effects';
 import { SplitText } from './ui/Text';
 import { nav, socials, ventures, site } from '../data/content';
 import { useApp } from '../context';

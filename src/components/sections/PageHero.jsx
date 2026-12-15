@@ -2,7 +2,7 @@ import { useRef } from 'react';
 import { Link } from 'react-router-dom';
 import { motion, useScroll, useTransform } from 'framer-motion';
 import { Eyebrow, SplitText } from '../ui/Text';
-import { Reveal } from '../ui/Motion.jsx';
+import { Reveal } from '../ui/Effects';
 import { useApp } from '../../context';
 import { ease } from '../ui/easing';
 

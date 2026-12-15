@@ -64,7 +64,7 @@
     padding-inline: 20px;
   }
   .hero-frame-wrap {
-    width: min(100%, 420px);
+    width: min(100%, 400px);
   }
   .hero-title {
     font-size: clamp(3.8rem, 17vw, 8rem);
@@ -146,6 +146,9 @@
   .quote-photo {
     max-width: 340px;
     margin-inline: auto;
+  }
+  .q3d-tag {
+    right: -8px;
   }
   .about-sticky {
     position: static;
